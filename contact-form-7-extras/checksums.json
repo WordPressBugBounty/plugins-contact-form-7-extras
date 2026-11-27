@@ -1,6 +1,6 @@
 {
 	"plugin": "contact-form-7-extras",
-	"version": "0.10.2",
+	"version": "0.10.3",
 	"files": {
 		"assets/css/admin.css": {
 			"md5": "f813bd49ce104a2da9bda0864c534bcb",
@@ -11,8 +11,8 @@
 			"sha256": "c3ee539595c9f76fe26c62c0998fc4850eb6163470e87b5e40ea00e44cc41041"
 		},
 		"assets/js/controls.js": {
-			"md5": "2b4c322598aa2e1df2b5e6999b250b30",
-			"sha256": "5531ff583494a10e6c0185cdef24c76d60b172ddf555f3e7c48654428a2d69e6"
+			"md5": "76a0bd5350d1952f6c3726eae28d67f1",
+			"sha256": "c6c2be0cbef3d0f9ec82c14f8925a4ddd8a8909e7addfcdc03323088b75bb26a"
 		},
 		"php/class-cf7-extras-form-settings.php": {
 			"md5": "dccb5261ea6a9755e7b6553683b218e2",
@@ -31,12 +31,12 @@
 			"sha256": "3fb0d1bdc6e8eae0f17cdc57e31f995e22dbc4d1d28830e387312df615e2264a"
 		},
 		"plugin.php": {
-			"md5": "9449b8cee43b5875bb518a8f51a6c009",
-			"sha256": "f7f89f0b5110c4d84d7fbc45781df2846b16a6d7d19a23dcebd2030f99cf1e0e"
+			"md5": "4fa0d9ffada335b63d41d527d6bb6e23",
+			"sha256": "f3a28e35a11536724228fad08094b79ec70466452870ed5be8f7a9301e61f898"
 		},
 		"readme.txt": {
-			"md5": "c72477d2294909b924a038e6f8e35630",
-			"sha256": "ced4ec9b41e7ba42f8a5278d87c402d54b50c68b1939e58d74ccb09694510dc1"
+			"md5": "b91536afbe15f75619680282f231abbf",
+			"sha256": "294bd291b1981aa07c1b61fdb2dfa18d2080fb7c75a17e5109b44629ccce757c"
 		}
 	}
 }
